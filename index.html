@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Basketball Score</title>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <h1 class="title" id="home">HOME</h1>
+            <div class="score1">
+                <h1 id="scorehome">Score: 0</h1>
+                <h1 id="foulhome">Foul: 0</h1>
+            </div>
+
+            <div class="rightbtn">
+                <button onclick="add1h()">+1</button>
+                <button onclick="add2h()">+2</button>
+                <button onclick="add3h()">+3</button>
+                <button onclick="foulh()">Foul</button>
+            </div>
+        </div>
+
+        <div>
+            <h1 class="title" id="guest">AWAY</h1>
+            <div class="score2">
+                <h1 id="scoreguest">Score: 0</h1>
+                <h1 id="foulguest">Foul: 0</h1>
+            </div>
+
+            <div class="rightbtn">
+                <button onclick="add1g()">+1</button>
+                <button onclick="add2g()">+2</button>
+                <button onclick="add3g()">+3</button>
+                <button onclick="foulg()">Foul</button>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button onclick="newgame()">New Game</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
